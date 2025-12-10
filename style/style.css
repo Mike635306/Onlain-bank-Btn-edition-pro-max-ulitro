@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Bebas+Neue&family=Caveat&family=Dosis:wght@200..800&family=Jaro:opsz@6..72&family=Lilita+One&family=Michroma&family=Orbitron:wght@400..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poetsen+One&family=Quicksand:wght@300..700&family=Rubik+Mono+One&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Science+Gothic:wght@100..900&family=Special+Gothic+Expanded+One&family=Triodion&display=swap');
+@import url(./stail.css);
+@import url(./vicers.css);
+@import url(./sterfa.css);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+#root{
+    background: rgba(0, 0, 0, 0.658);
+    width: 100%;
+    height: 100%;
+ 
+}
+
+body{
+
+background: url(../assets/witcher-3-lake-bc-1600x1200.jpg);
+
+}
+.app{
+width: 100vw;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: space-around;
+flex-direction: column;
+border: 1px solid wheat;
+}
+.form{
+display: flex;
+flex-direction: column;
+gap: 50px;
+
+}
+.btn{
+  border-radius: 15px;
+  width: 100px;
+  height: 30px;
+background:grey;
+color: black;
+border: 1px solid wheat;
+ &:hover{
+background:greenyellow;
+color: darkblue;
+border: 1px solid darkblue;
+
+ }
+}
+
+
+
+#add{
+display: flex;
+width: 100%;
+max-width: 1000px;
+min-height: 100vh;
+margin: 0 auto;
+padding: 1rem;
+background: rgba(0, 0, 0, 0.589);
+ border-radius: 15px;
+   backdrop-filter: blur(10px);
+   overflow: hidden;
+   border: 1px solid wheat;
+}
+#app{
+display: flex;
+background: black;
+border-radius: 15px;
+padding: 1rem;
+width: 1000px;
+height: 70px;
+border: 1px solid wheat;
+h1{
+ font-family: "Science Gothic", sans-serif;
+  color: wheat;
+ 
+}
+
+}
+
+#container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  width: 970px;
+  height: 700px;
+  border-radius: 20px;
+  padding: 5px;
+
+}
+
+#rth{
+  background: black;
+width: 100vw;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: space-around;
+flex-direction: column;
+
+}
+#form{
+display: flex;
+flex-direction: column;
+gap: 50px;
+
+}
+
+#aff1{
+background: black;
+width: 300px;
+height: 400px;
+border-radius: 15px;
+border: 1px solid wheat;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:20px;
+h3{
+   font-family: "Science Gothic", sans-serif;
+  color: gray;
+}
+}
+#aff2{
+background: black;
+width: 300px;
+height: 400px;
+border-radius: 15px;
+border: 1px solid wheat;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:20px;
+h3{
+  font-family: "Science Gothic", sans-serif;
+  color: grey;
+}
+}
+#aff3{
+background: black;
+width: 300px;
+height: 400px;
+border-radius: 15px;
+border: 1px solid wheat;
+display: flex;
+padding: 10px;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:20px;
+h3{
+ font-family: "Science Gothic", sans-serif;
+  color: grey;
+}
+h4{
+   font-family: "Science Gothic", sans-serif;
+  color: grey;
+}
+}
+
+#mir1{
+background:rgba(1, 119, 119, 0.774) ;
+ font-family: "Science Gothic", sans-serif;
+color: white;
+width: 300px;
+height: 75px;
+border-radius: 15px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:20px;
+&:hover{
+cursor: pointer;
+color: darkblue;
+border: 1px solid darkblue;
+background: greenyellow;
+}
+}
+#mir2{
+background:rgba(1, 119, 119, 0.774) ;
+ font-family: "Science Gothic", sans-serif;
+color: white;
+width: 300px;
+height: 70px;
+border-radius: 15px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+display: flex;
+
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:10px;
+&:hover{
+cursor: pointer;
+color: darkblue;
+border: 1px solid darkblue;
+background: greenyellow;
+}
+}
+#mir3{
+background:rgba(1, 119, 119, 0.774) ;
+ font-family: "Science Gothic", sans-serif;
+color: white;
+width: 300px;
+height: 75px;
+border-radius: 15px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:10px;
+&:hover{
+cursor: pointer;
+color: darkblue;
+border: 1px solid darkblue;
+background: greenyellow;
+}
+}
+#mir4{
+background:rgba(1, 119, 119, 0.774) ;
+ font-family: "Science Gothic", sans-serif;
+color: white;
+width: 300px;
+height: 75px;
+border-radius: 15px;
+border: 1px solid rgba(0, 0, 0, 0.1);
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap:10px;
+&:hover{
+cursor: pointer;
+color: darkblue;
+border: 1px solid darkblue;
+background: greenyellow;
+}
+}
+#rom{
+display: flex;
+padding: 10px;
+justify-content: center;
+
+  h4{
+color: wheat;
+
+&:hover{
+  cursor: pointer;
+  color: rgb(197, 114, 86);
+}
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
